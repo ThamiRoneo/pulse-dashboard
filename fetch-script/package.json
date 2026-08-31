@@ -1,0 +1,18 @@
+{
+  "name": "pulse-fetch-script",
+  "version": "1.0.0",
+  "description": "Pulls live earthquake and weather data into Supabase for the Pulse dashboard challenge.",
+  "main": "fetchData.ts",
+  "scripts": {
+    "fetch": "ts-node fetchData.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "ts-node": "^10.9.2",
+    "@types/node": "^22.5.0"
+  }
+}
